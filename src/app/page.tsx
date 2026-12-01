@@ -325,7 +325,7 @@ function NavBar() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 900);
+    const checkMobile = () => setIsMobile(window.innerWidth < 960);
     checkMobile();
     window.addEventListener("resize", checkMobile);
     return () => window.removeEventListener("resize", checkMobile);
@@ -345,21 +345,21 @@ function NavBar() {
       backdropFilter: scrolled ? "blur(16px)" : "none",
       transition: "background-color 0.2s, border-color 0.2s",
     }}>
-      <nav style={{ maxWidth: 1024, margin: "0 auto", padding: "0 24px", height: 64, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+      <nav style={{ maxWidth: 1120, margin: "0 auto", padding: "0 24px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20 }}>
         {/* Brand */}
-        <a href="#" style={{ display: "flex", flexDirection: "column", textDecoration: "none", lineHeight: 1.2 }}>
+        <a href="#" style={{ display: "flex", flexDirection: "column", textDecoration: "none", lineHeight: 1.2, flexShrink: 0 }}>
           <span style={{ fontSize: 17, fontWeight: 800, letterSpacing: "0.04em", color: "var(--text-primary)" }}>
             H<span style={{ color: "var(--cobalt)" }}>B</span>T
           </span>
-          <span style={{ fontSize: 10, fontWeight: 500, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--text-muted)" }}>Engineering student</span>
+          <span style={{ fontSize: 10, fontWeight: 500, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--text-muted)", whiteSpace: "nowrap" }}>Future Engineering Student</span>
         </a>
 
         {/* Desktop center links */}
         {!isMobile && (
-          <ul style={{ display: "flex", alignItems: "center", gap: 24, listStyle: "none", margin: 0, padding: 0 }}>
+          <ul style={{ display: "flex", alignItems: "center", gap: 20, listStyle: "none", margin: 0, padding: 0 }}>
             {NAV_LINKS.map(({ label, href }) => (
               <li key={href}>
-                <a href={href} style={{ fontSize: 13, fontWeight: 500, color: "var(--text-secondary)", textDecoration: "none", transition: "color 0.15s" }}
+                <a href={href} style={{ fontSize: 13, fontWeight: 500, color: "var(--text-secondary)", textDecoration: "none", transition: "color 0.15s", whiteSpace: "nowrap" }}
                   onMouseEnter={e => (e.currentTarget.style.color = "var(--cobalt)")}
                   onMouseLeave={e => (e.currentTarget.style.color = "var(--text-secondary)")}>
                   {label}
@@ -370,15 +370,15 @@ function NavBar() {
         )}
 
         {/* Right actions */}
-        <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
           {!isMobile && (
             <>
-              <a href="/cv-hamza-ben-tekaya.pdf" download="Hamza_Ben_Tekaya_CV.pdf" target="_blank" rel="noopener noreferrer" style={{ padding: "7px 15px", borderRadius: 8, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.03em", backgroundColor: "var(--cobalt-bg)", color: "var(--cobalt)", border: "1px solid var(--cobalt-border)", textDecoration: "none", transition: "opacity 0.15s" }}
+              <a href="/cv-hamza-ben-tekaya.pdf" download="Hamza_Ben_Tekaya_CV.pdf" target="_blank" rel="noopener noreferrer" style={{ padding: "7px 15px", borderRadius: 8, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.03em", backgroundColor: "var(--cobalt-bg)", color: "var(--cobalt)", border: "1px solid var(--cobalt-border)", textDecoration: "none", transition: "opacity 0.15s", whiteSpace: "nowrap" }}
                 onMouseEnter={e => (e.currentTarget.style.opacity = "0.75")}
                 onMouseLeave={e => (e.currentTarget.style.opacity = "1")}>
                 ↓ Download CV
               </a>
-              <a href="#contact" style={{ padding: "7px 15px", borderRadius: 8, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.03em", backgroundColor: "var(--amber-bg)", color: "var(--amber)", border: "1px solid var(--amber-border)", textDecoration: "none", transition: "opacity 0.15s" }}
+              <a href="#contact" style={{ padding: "7px 15px", borderRadius: 8, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.03em", backgroundColor: "var(--amber-bg)", color: "var(--amber)", border: "1px solid var(--amber-border)", textDecoration: "none", transition: "opacity 0.15s", whiteSpace: "nowrap" }}
                 onMouseEnter={e => (e.currentTarget.style.opacity = "0.75")}
                 onMouseLeave={e => (e.currentTarget.style.opacity = "1")}>
                 Contact
@@ -965,7 +965,7 @@ export default function Page() {
       <footer style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: 1024, margin: "0 auto", padding: "22px 24px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 10, fontSize: 12.5, color: "var(--text-muted)" }}>
           <span>© 2026 Hamza Ben Tekaya</span>
-          <span style={{ color: "var(--cobalt)" }}>Sousse, Tunisia · Engineering Student</span>
+          <span style={{ color: "var(--cobalt)" }}>Sousse, Tunisia · Future Engineering Student</span>
         </div>
       </footer>
     </>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Hamza Ben Tekaya — Engineering Portfolio",
+  title: "Hamza Ben Tekaya — Future Engineering Student",
   description:
-    "Personal portfolio of Hamza Ben Tekaya — prospective Electrical & Electronic Engineering student, Technical Baccalaureate graduate with Highest Honors (Mention Très Bien, 17.05/20), and founder of multiple ventures.",
+    "Personal portfolio of Hamza Ben Tekaya — future Electrical & Electronic Engineering student, Technical Baccalaureate graduate with Highest Honors (Mention Très Bien, 17.05/20), and founder of multiple ventures.",
   authors: [{ name: "Hamza Ben Tekaya" }],
   keywords: [
     "Hamza Ben Tekaya",
@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     "IPEIM",
   ],
   openGraph: {
-    title: "Hamza Ben Tekaya — Engineering Portfolio",
+    title: "Hamza Ben Tekaya — Future Engineering Student",
     description:
-      "Electrical & Electronic Engineering student, entrepreneur, and photographer based in Sousse, Tunisia.",
+      "Future Electrical & Electronic Engineering student, entrepreneur, and photographer based in Sousse, Tunisia.",
     locale: "en_US",
     type: "website",
   },
