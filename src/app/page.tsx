@@ -625,7 +625,7 @@ export default function Page() {
               activeId={activeMilestone}
               onToggle={handleMilestoneToggle}
               period="2026 – Present"
-              title="Industrial IoT & Predictive Maintenance System"
+              title="Industrial IoT Systems Intern"
               institution="Family Brick Factory — R&D"
               accentColor="var(--cobalt)"
               description={<>Conducting technical research and system architecture to equip brick transport wagons with <strong style={{ color: "var(--cobalt)" }}>embedded electronic cards</strong> and strategically placed factory sensors. Tracks start timestamps, cycle counts, operating duration, and wagon references over a <strong style={{ color: "var(--cobalt)" }}>local network</strong> connected to a central laptop — allowing technicians to look up any wagon reference directly from a mobile phone to streamline maintenance scheduling and reduce unplanned downtime.</>}
