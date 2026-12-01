@@ -269,7 +269,7 @@ function ThirtySecondModal({ onClose }: { onClose: () => void }) {
   }, [onClose]);
 
   const rows = [
-    { label: "Currently", value: "Engineering preparatory student in Tunisia & prospective Electrical & Electronic Engineering candidate." },
+    { label: "Currently", value: "One-year Industrial IoT Systems Intern at an industrial firm." },
     { label: "Exploring", value: "Semiconductors, microchips, mechatronics, and industrial IoT systems." },
     { label: "Recent highlight", value: "Ranked 285th of 11,350 students nationally (top 2.51%) in the Tunisian Technical Baccalaureate with Highest Honors (Mention Très Bien, 17.05 / 20)." },
     { label: "Experience", value: "Industrial IoT R&D, hardware repair & custom PC micro-business, commercial brand photography, and e-commerce." },
